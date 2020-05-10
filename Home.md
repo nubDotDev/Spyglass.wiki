@@ -40,7 +40,7 @@ messages:
   command-spy: "&8[&bCOMMAND&8] &r%sender%&8: &7%command%"
   # %sender%: name of the command sender
   # %command%: command being executed
-  social-spy: "&8[&bSOCIAL&8] &r%sender% &8► &r%recipient%&8: &7%message%"
+  social-spy: "&8[&bSOCIAL&8] &r%sender% &8> &r%recipient%&8: &7%message%"
 
 # IMPORTANT: All command names must be lower-case
 
