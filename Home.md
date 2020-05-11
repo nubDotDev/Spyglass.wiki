@@ -19,6 +19,7 @@ Welcome to the Spyglass wiki!
 | spyglass.bypass | You can spy on blacklisted or non-whitelisted commands |
 
 ## Config
+```YAML
 ##############################
 #    Spyglass Config File    #
 #   Developed by nubDotDev   #
