@@ -19,7 +19,6 @@ Welcome to the Spyglass wiki!
 | spyglass.bypass | You can spy on blacklisted or non-whitelisted commands |
 
 ## Config
-```YAML
 ##############################
 #    Spyglass Config File    #
 #   Developed by nubDotDev   #
@@ -44,7 +43,7 @@ messages:
 
 # IMPORTANT: All command names must be lower-case
 
-# Will make command spy detect social commands if true
+# Will make command spy detect social and reply commands if true
 command-spy-on-social-commands: false
 # Will make the blacklist the only commands that can be spied on if true
 blacklist-is-whitelist: false
